@@ -8,15 +8,15 @@
 ```
 {
   date: <String>,
-  feedUrl: <String>,
-  feedFormat: <String>,
+  url: <String>,
+  format: <String>,
   results: <Objects[]>
 }
 ```
 
 Поле `date` содержит дата и время окончания загрузки объявлений в расширенном формате ISO 8601 (например, `2011-10-05T14:48:00.000Z`).  
-Поле `feedUrl` содержит ссылку на источник данных для выгрузки (вида `http://some-domain/feed.xml`).  
-Поле `feedFormat` содержит строковый код формата (`dmc` – XML-формат сайта domchel.ru, `yrl` – формат Яндекс.Недвижимость).  
+Поле `url` содержит ссылку на источник данных для выгрузки (вида `http://some-domain/feed.xml`).  
+Поле `format` содержит строковый код формата (`dmc` – XML-формат сайта domchel.ru, `yrl` – формат Яндекс.Недвижимость).  
 Поле `results` представляет собой массив объектов-результатов для каждого объявления.
 Эти объекты имеют следующий формат:
 ```
@@ -51,8 +51,8 @@
 ```
 {
   "date": "Tue Jan 05 2016 14:49:18 GMT+0500",
-  "feedFormat": "yrl",
-  "feedUrl": "http://houseplace.dev.kitchel.ru/unload/2m2.xml",
+  "url": "http://houseplace.dev.kitchel.ru/unload/2m2.xml",
+  "format": "yrl",
   "results": [
     { "id": "10001" code: "crd" },
     { "id": "10002", code: "fld", "errors": ["Ошибка в значении поля \"space\""]},
