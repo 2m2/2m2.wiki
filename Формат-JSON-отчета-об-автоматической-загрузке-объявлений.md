@@ -56,9 +56,9 @@
   "results": [
     { "id": "10001" code: "crd" },
     { "id": "10002", code: "fld", "errors": ["Ошибка в значении поля \"space\""]},
-    { "id": "10003", "code": "upd",  "moderation": "pss" },
-    { "id": "10004", "code": "upd",  "moderation": "pnd" },
-    { "id": "10005", "code": "upd",  "moderation": "rjc",  "rejectReason": "Неправдоподобная цена" },
+    { "id": "10003", "code": "upd", "moderation": "pss" },
+    { "id": "10004", "code": "upd", "moderation": "pnd" },
+    { "id": "10005", "code": "upd", "moderation": "rjc",  "rejectReason": "Неправдоподобная цена" },
     { "id": "10006", code: "sme" },
     { "id": "10007", code: "dlt" },
     { "id": "10008", code: "dup" }
