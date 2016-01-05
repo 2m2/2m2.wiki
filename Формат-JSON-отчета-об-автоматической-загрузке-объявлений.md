@@ -51,7 +51,7 @@
 ```
 {
   "date": "Tue Jan 05 2016 14:49:18 GMT+0500",
-  "url": "http://houseplace.dev.kitchel.ru/unload/2m2.xml",
+  "url": "http://domain.ru/listings/2m2.xml",
   "format": "yrl",
   "results": [
     { "id": "10001" code: "crd" },
