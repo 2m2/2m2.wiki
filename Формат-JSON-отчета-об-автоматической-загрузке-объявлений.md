@@ -25,7 +25,7 @@
   code: <String>,
   errors: <String[]>,
   moderation: <String>,
-  rejectReason: <String>
+  moderationRejectReason: <String>
 }
 ```
 Поле `id` содержит идентификатор объявления как в фиде.  
@@ -45,7 +45,7 @@
 * `pnd` (pending) – объявление ожидает модерации;
 * `rjc` (rejected) – объявление было отклонено модератором.
  
-Поле `rejectReason` является текстовым описанием причины отклонения при модерации. Например, «неправдоподобная цена», «нарушение правил размещения» и т.п.
+Поле `moderationRejectReason` является текстовым описанием причины отклонения при модерации. Например, «неправдоподобная цена», «нарушение правил размещения» и т.п.
 
 ### Пример отчета:
 ```
@@ -58,7 +58,7 @@
     { "id": "10002", code: "fld", "errors": ["Ошибка в значении поля \"space\""]},
     { "id": "10003", "code": "upd", "moderation": "pss" },
     { "id": "10004", "code": "upd", "moderation": "pnd" },
-    { "id": "10005", "code": "upd", "moderation": "rjc",  "rejectReason": "Неправдоподобная цена" },
+    { "id": "10005", "code": "upd", "moderation": "rjc",  "moderationRejectReason": "Неправдоподобная цена" },
     { "id": "10006", code: "sme" },
     { "id": "10007", code: "dlt" },
     { "id": "10008", code: "dup" }
