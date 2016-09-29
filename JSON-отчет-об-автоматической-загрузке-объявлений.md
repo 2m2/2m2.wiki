@@ -56,11 +56,11 @@
   "url": "http://domain.ru/listings/2m2.xml",
   "format": "yrl",
   "listings": [
-    { "id": "10001", url: "http://2m2.ru/listings/1", code: "crd" },
+    { "id": "10001", "url": "http://2m2.ru/listings/1", code: "crd" },
     { "id": "10002", code: "fld", "errors": ["Ошибка в значении поля \"space\""]},
-    { "id": "10003", url: "http://2m2.ru/listings/2", "code": "upd", "moderation": "pss" },
-    { "id": "10004", url: "http://2m2.ru/listings/3", "code": "upd", "moderation": "pnd" },
-    { "id": "10005", url: "http://2m2.ru/listings/4", "code": "upd", "moderation": "rjc",  "moderationRejectReason": "Неправдоподобная цена" },
+    { "id": "10003", "url": "http://2m2.ru/listings/2", "code": "upd", "moderation": "pss" },
+    { "id": "10004", "url": "http://2m2.ru/listings/3", "code": "upd", "moderation": "pnd" },
+    { "id": "10005", "url": "http://2m2.ru/listings/4", "code": "upd", "moderation": "rjc",  "moderationRejectReason": "Неправдоподобная цена" },
     { "id": "10006", code: "sme" },
     { "id": "10007", code: "dlt" },
     { "id": "10008", code: "dup" }
